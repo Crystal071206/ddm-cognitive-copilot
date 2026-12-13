@@ -65,7 +65,7 @@ def main():
     args = ap.parse_args()
 
     rows, use_pd = load_csv(args.csv_path)
-    n_rows = len(rows) if use_pd else len(rows)
+    n_rows = len(rows)
     print(f"=== DDM 数据体检: {args.csv_path} ===")
     print(f"总试次数: {n_rows}")
 
